@@ -12,4 +12,4 @@ https://github.com/cbeta-org/xml-p5-2018
 
 版權說明請參考
 
-https://www.cbeta.org/copyright.php
+https://www.cbeta.org/copyright
